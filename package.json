@@ -1,0 +1,24 @@
+{
+    "name": "@enmaboya/tau-laravel-vite",
+    "version": "0.0.1",
+    "private": false,
+    "type": "module",
+    "exports": {
+        ".": "./dist/index.js"
+    },
+    "peerDependencies": {
+        "@enmaboya/tau-start": "0.0.1",
+        "laravel-vite-plugin": "^3.1",
+        "vite": "^8.0.0"
+    },
+    "scripts": {
+        "build": "vite build && tsc --project tsconfig.build.json && node fixDeclarationImports.mjs dist"
+    },
+    "files": [
+        "dist"
+    ],
+    "devDependencies": {
+        "@types/node": "24.19.4",
+        "typescript": "6.0.3"
+    }
+}
